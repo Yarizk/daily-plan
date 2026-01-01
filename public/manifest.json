@@ -1,0 +1,17 @@
+{
+  "name": "DayFlow",
+  "short_name": "DayFlow",
+  "description": "Your days, captured and planned - A beautiful calendar journaling app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F9FAFB",
+  "theme_color": "#4F46E5",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
